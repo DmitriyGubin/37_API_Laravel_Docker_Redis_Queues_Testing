@@ -1,6 +1,6 @@
 # API сервиса управления заказами
 
-**Стек:** PHP 8.4+, Laravel 12, MySQL или PostgreSQL, Redis, Docker
+**Стек:** PHP 8.4+, Laravel 12, MySQL, Redis, Docker
 
 ---
 
