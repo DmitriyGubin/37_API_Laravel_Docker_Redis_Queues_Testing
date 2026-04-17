@@ -11,6 +11,8 @@
 3) В контейнере: composer install
 4) php artisan migrate
 5) php artisan db:seed
+6) php artisan queue:work --- запуск очереди
+7) php artisan test --- запуск тестов
 
 В корне файл "схема.jpg" cо структурой базы данных.
 
